@@ -1,49 +1,46 @@
-# FaceCheck – Control de asistencia
+# FaceCheck
 
-Interfaz web para que los trabajadores de una empresa registren su **entrada** y **salida** con su DNI y verificación facial. Se adapta a celular, tablet y PC.
+Sistema web de registro de asistencia con DNI y cámara.
 
-## Cómo funciona
+🔗 **Demo en vivo:** https://traviprogress.github.io/faceCheck/
 
-1. El trabajador escribe su DNI.
-2. Elige **Entrada** o **Salida**.
-3. El sistema muestra sus datos y verifica su rostro.
-4. Aparece la confirmación con la hora del registro.
+## Descripción
+
+FaceCheck es una aplicación web para registrar la entrada y salida del personal de una empresa. El trabajador ingresa su DNI, elige si marca **entrada** o **salida** y coloca su rostro frente a la cámara para validar el registro. La interfaz muestra la fecha actual y la foto del trabajador.
+
+Proyecto académico desarrollado en **SENATI** (segundo ciclo de Desarrollo de Software) para una empresa ficticia.
+
+## Funcionalidades
+
+- Ingreso del trabajador por DNI
+- Registro de entrada y salida
+- Vista de cámara con marco para el rostro
+- Fecha actual en pantalla
+- Diseño adaptado a celular y computadora
 
 ## Tecnologías
 
 - HTML5
-- CSS3 (Flexbox y diseño responsive)
+- CSS3
 - JavaScript
+- GitHub Pages (publicación)
 
-## Estructura
+## Cómo usarlo
 
-```
-facecheck/
-├── index.html
-├── README.md
-└── assets/
-    ├── css/styles.css
-    ├── js/main.js
-    └── img/
-```
+1. Abre la demo: https://traviprogress.github.io/faceCheck/
+2. Permite el acceso a la cámara cuando el navegador lo pida.
+3. Ingresa tu DNI, elige Entrada o Salida y coloca tu rostro dentro del marco.
 
-## DNI de prueba
+Para ejecutarlo en tu computadora, clona el repositorio y abre `index.html` en el navegador:
 
-| DNI      | Trabajador                |
-| -------- | ------------------------- |
-| 12345678 | Juan Pérez – Operario     |
-| 87654321 | María López – Supervisora |
-| 11223344 | Carlos Ramos – Almacenero |
+    git clone https://github.com/TraviProgress/faceCheck.git
 
-## Nota
+## Próximas mejoras
 
-La verificación facial y la lista de trabajadores son simuladas. En un sistema real se conectarían a una cámara y a una base de datos.
+- Guardar los registros de asistencia en una base de datos
+- Reporte de asistencia por trabajador y por fecha
 
 ## Autor
 
-Fernando Travi – SENATI
-Arlen Arbildo – SENATI
-
-## Link de Figma
-
-https://www.figma.com/design/ZIttRYJ7VrctSEudPWGITV/Sin-t%C3%ADtulo?node-id=0-1&t=7gm4DwSa8DJHCyft-1
+**Fernando**, estudiante de Desarrollo de Software en SENATI (Perú).
+GitHub: [TraviProgress](https://github.com/TraviProgress)
